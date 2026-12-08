@@ -1,0 +1,23 @@
+[project]
+name = "dummyjson-user-insights"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Amanda Słobodzian", email = "amanda.slobodzian@capgemini.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic>=2.14.4",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "requests>=2.34.2",
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+dummyjson-user-insights = "dummyjson_user_insights:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

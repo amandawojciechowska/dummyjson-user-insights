@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+/users.csv
+/users.db
+/src/dummyjson_user_insights/data/users.csv
+/src/dummyjson_user_insights/data/users.db
